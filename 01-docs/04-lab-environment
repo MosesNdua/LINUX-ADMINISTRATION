@@ -1,0 +1,6 @@
+Operating System: Kali Linux
+Environment: Local Linux laboratory
+Administrative interface: Terminal
+Authentication service: OpenSSH
+User accounts: alice, bob and charlie
+Group: itstaff
