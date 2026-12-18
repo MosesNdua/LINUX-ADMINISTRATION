@@ -1,0 +1,11 @@
+Kali linux - OS 
+Linux terminal - System administration
+Bash - command execution and automation
+Open SSH - secure remote authentication
+PAM - Password authentication and quality policies 
+sudo - peivilleged access management
+chmod - file permission management 
+chown - Ownership management
+usermod/useradd - User Account management
+groupadd - group administration
+chage - password aging management
