@@ -1,0 +1,5 @@
+This project focuses on implementing Linux system administration and security controls through practical user management, group management,
+file permissions, SSH authentication, password policies and privileged access management.
+The laboratory demonstrates how Linux systems can be configured to control user access, protect sensitive resources,
+enforce authentication requirements and restrict administrative privileges.
+The implementation was conducted in a Linux laboratory environment using command-line administration tools.
