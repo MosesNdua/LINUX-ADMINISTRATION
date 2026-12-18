@@ -1,0 +1,8 @@
+Implement secure Linux user and group management.
+Configure user authentication and account security.
+Apply appropriate file and directory permissions.
+Implement SSH public-key authentication.
+Enforce password complexity requirements.
+Configure password expiration and aging policies.
+Apply the principle of least privilege through sudo access controls.
+Verify and document implemented security configurations.
