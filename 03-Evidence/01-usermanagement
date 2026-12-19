@@ -1,0 +1,21 @@
+ 1. Verify currently logged-in user
+whoami
+
+# 2. Display UID, GID and group membership
+id
+
+# 3. Create users
+sudo useradd -m alice
+sudo useradd -m bob
+sudo useradd -m charlie
+
+# 4. Assign passwords
+sudo passwd alice
+sudo passwd bob
+sudo passwd charlie
+
+# 5. Verify created users
+grep -E '^(alice|bob|charlie):' /etc/passwd
+
+# 6. Change Alice's login shell
+sudo usermod -s /bin/bash alice
