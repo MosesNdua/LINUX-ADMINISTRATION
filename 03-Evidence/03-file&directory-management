@@ -1,0 +1,23 @@
+# 1. Create shared directory
+sudo mkdir /shared-it
+
+# 2. Assign group ownership
+sudo chown root:itstaff /shared-it
+
+# 3. Set directory permissions
+sudo chmod 770 /shared-it
+
+# 4. Verify directory permissions
+ls -ld /shared-it
+
+# 5. Create project file
+sudo touch /shared-it/project.txt
+
+# 6. Assign file ownership
+sudo chown alice:itstaff /shared-it/project.txt
+
+# 7. Verify file permissions and ownership
+ls -l /shared-it/project.txt
+
+# 8. Verify directory contents as administrator
+sudo ls -l /shared-it
