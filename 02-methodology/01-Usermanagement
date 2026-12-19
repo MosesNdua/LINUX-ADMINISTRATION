@@ -1,0 +1,7 @@
+Identifying the currently logged-in user.
+Displaying UID, GID and group membership.
+Creating alice, bob and charlie accounts.
+Assigning passwords.
+Modifying the login shell.
+Locking and unlocking user accounts.
+Removing a user account and its home directory.
