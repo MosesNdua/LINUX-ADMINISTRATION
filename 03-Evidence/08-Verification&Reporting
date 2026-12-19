@@ -1,0 +1,35 @@
+# Display user accounts
+cat /etc/passwd
+
+# Display group accounts
+cat /etc/group
+
+# Verify Alice's identity
+id alice
+
+# Verify Bob's identity
+id bob
+
+# Verify Alice's group membership
+groups alice
+
+# Verify Bob's group membership
+groups bob
+
+# Verify directory permissions
+ls -ld /shared-it
+
+# Verify file ownership
+sudo ls -l /shared-it
+
+# Verify Alice's password aging
+sudo chage -l alice
+
+# Verify SSH service
+sudo systemctl status ssh
+
+# Verify Alice's sudo privileges
+sudo -l -U alice
+
+# Verify Bob's sudo privileges
+sudo -l -U bob
