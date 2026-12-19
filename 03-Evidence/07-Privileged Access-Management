@@ -1,0 +1,28 @@
+# Add Alice to sudo group
+sudo usermod -aG sudo alice
+
+# Verify Alice's group membership
+groups alice
+
+# Display Alice's sudo privileges
+sudo -l -U alice
+
+# Check systemctl location
+command -v systemctl
+
+# Create Bob's sudoers configuration
+sudo visudo -f /etc/sudoers.d/bob-ssh-restart
+
+bob ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart ssh
+
+# Switch to Bob
+su - bob
+
+# Test authorised SSH restart
+sudo systemctl restart ssh
+
+# Test unauthorised administrative operation
+sudo apt update
+
+# Verify Bob's sudo privileges
+sudo -l
