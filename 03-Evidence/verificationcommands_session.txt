@@ -1,0 +1,242 @@
+Script started on 2026-12-19 11:12:25-05:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="235" LINES="61"]
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hexit[36me[36mx[36mi[36mt[39m[36ms[36mu[36md[36mo[39m ls -l /shared-it/project.txt[33D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [36ml[36ms[39m [32m-[32ml[39m[23C[33D[4m[32ml[4m[32ms[4m[32m [4m[32m-[24m[39ml[36m [36m/[39ms[32mh[32ma[39m[5P[18C     [28D[24m[36ml[24m[36ms[39m[24m[39m [24m[32m-[32ml[39m[39m [39m/s[39mh[39ma[18C[28D[36ms[36mu[39m[2C[32m [39malice                  [18D[32m-[39m[39m [5C[10D[36ml[36ms[39m[2Cl /shared-it[13D[32m-[32ml[39m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[11Dd[1m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[0mt[13D[32ml[32md[39m[0m [8C[1mi[1mt[0m[17D[36mg[36mr[39mo[32mu[32mp[32ms[39m [1mb[1mo[1mb[0m[0m [0m [0m [0m [0m [0m [0m [10D[36mg[36mr[36mo[36mu[36mp[36ms[39m [0mb[0mo[0mbalice[12D[36mc[36ma[36mt[36m [36m/[36me[39mtc/group[12D[36mt[39m[39m [39m[1m/[39m[1me[1mt[1mc[1m/[1mg[1mr[1mo[1mu[1mp[0m[1mp[1ma[1ms[1ms[1mw[0md[1mw[1md[0m[15D[36me[36mx[36mi[39mt[0m [0m [0m [0m [0m [0m [0m [0m [0m [0m [0m [11D[36mi[36mt[39m[36mc[36ma[36mt[36m [39m/etc/passwd[13D[36mt[39m[39m [1m/[1me[1mt[1mc[1m/[1mp[1ma[1ms[1ms[1mw[1md[0m[?1l>[?2004l
+root:x:0:0:root:/root:/usr/bin/zsh
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:997:997:systemd Network Management:/:/usr/sbin/nologin
+_dhcpcd:x:995:995:DHCP Client Daemon:/var/lib/dhcpcd:/sbin/nologin
+tss:x:988:988:tss user for tpm2:/:/usr/sbin/nologin
+strongswan:x:100:65534::/var/lib/strongswan:/usr/sbin/nologin
+systemd-timesync:x:987:987:systemd Time Synchronization:/:/usr/sbin/nologin
+_gophish:x:103:103::/var/lib/gophish:/usr/sbin/nologin
+iodine:x:101:65534::/run/iodine:/usr/sbin/nologin
+messagebus:x:986:986:System Message Bus:/nonexistent:/usr/sbin/nologin
+tcpdump:x:985:985:tcpdump:/nonexistent:/usr/sbin/nologin
+miredo:x:102:65534::/var/run/miredo:/usr/sbin/nologin
+_rpc:x:104:65534::/run/rpcbind:/usr/sbin/nologin
+statd:x:105:65534::/var/lib/nfs:/usr/sbin/nologin
+redis:x:106:106::/var/lib/redis:/usr/sbin/nologin
+stunnel:x:981:981:stunnel service system account:/var/run/stunnel:/usr/sbin/nologin
+redsocks:x:107:107::/var/run/redsocks:/usr/sbin/nologin
+sshd:x:980:65534:sshd user:/run/sshd:/usr/sbin/nologin
+dnsmasq:x:979:65534:dnsmasq:/var/lib/misc:/usr/sbin/nologin
+Debian-snmp:x:108:108::/var/lib/snmp:/bin/false
+mysql:x:978:978:MariaDB Server:/nonexistent:/bin/false
+sslh:x:109:109::/nonexistent:/usr/sbin/nologin
+postgres:x:110:110:PostgreSQL administrator:/var/lib/postgresql:/bin/bash
+avahi:x:111:111:Avahi mDNS daemon:/run/avahi-daemon:/usr/sbin/nologin
+speech-dispatcher:x:976:976:Speech Dispatcher:/run/speech-dispatcher:/bin/false
+usbmux:x:112:46:usbmux daemon:/var/lib/usbmux:/usr/sbin/nologin
+mosquitto:x:975:975::/var/lib/mosquitto:/usr/sbin/nologin
+cups-pk-helper:x:999:999:user for cups-pk-helper service:/nonexistent:/usr/sbin/nologin
+nm-openvpn:x:974:974:NetworkManager OpenVPN:/var/lib/openvpn/chroot:/usr/sbin/nologin
+inetsim:x:973:973::/var/lib/inetsim:/usr/sbin/nologin
+_gvm:x:113:112::/var/lib/openvas:/usr/sbin/nologin
+pipewire:x:972:972:system user for pipewire:/nonexistent:/usr/sbin/nologin
+nm-openconnect:x:971:971:NetworkManager OpenConnect plugin:/:/usr/sbin/nologin
+saned:x:114:114::/var/lib/saned:/usr/sbin/nologin
+geoclue:x:970:970::/var/lib/geoclue:/usr/sbin/nologin
+lightdm:x:115:113:Light Display Manager:/var/lib/lightdm:/bin/false
+polkitd:x:969:969:User for polkitd:/:/usr/sbin/nologin
+rtkit:x:968:968:RealtimeKit:/proc:/usr/sbin/nologin
+colord:x:967:967:colord colour management daemon:/var/lib/colord:/usr/sbin/nologin
+pcscd:x:966:966:PC/SC Smart Card Daemon:/:/usr/sbin/nologin
+hacker:x:1000:1000:hacker,,,:/home/hacker:/usr/bin/zsh
+izoo:x:1001:1001::/home/izoo:/bin/sh
+mbush:x:1002:1002::/home/mbush:/bin/sh
+mose:x:1003:1003::/home/mose:/bin/sh
+faith:x:1004:1004::/home/greg:/bin/sh
+maina:x:1005:1006::/home/maina:/bin/sh
+alice:x:1006:1007::/home/alice:/bin/bash
+bob:x:1007:1008::/home/bob:/bin/sh
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo ls -l /shared-it/project.txt[39m[32D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39m/[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [27D[4m[32m/[24m[39m[4m[32m/[4m[32me[24m[39m[24m[39m[1m/[24m[39m[1me[0m[1me[1mt[0m[1mt[1mc[0m[0m[4m[32m/[0m[4m[32me[0m[4m[32mt[0m[4m[32mc[24m[39m[4m[32mc[4m[32m/[24m[39m[4m[32m/[4m[32mg[24m[39m[24m[39m[1m/[24m[39m[1me[24m[39m[1mt[24m[39m[1mc[24m[39m[1m/[24m[39m[1mg[0m[1mg[1mr[0m[1mg[0m[0m [1m/[0m[0m [0m[4m[32m/[0m[4m[32me[0m[4m[32mt[0m[4m[32mc[0m[4m[32m/[24m[39m[4m[32mc[24m[39m[24m[39m [4m[32mt[24m[39m[24m[39m [24m[39m[1m/[24m[39m[1me[24m[39m[1mt[0m[1me[0m[0m [1m/[0m[0m [0m[4m[32m/[24m[39m[24m[39m [38;5;244mls -l /shared-it/project.txt[39m[28D[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [29D[38;5;244m ls -l /shared-it/project.txt[39m[29D[4m[32md[24m[39m[24m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [30D[39m[4ms[39m[4mu[39m[4md[24m[38;5;244mo ls -l /shared-it/project.txt[39m[30D[4ms[4mu[24m[24m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [31D[24m[36ms[24m[36mu[39m[38;5;244mdo ls -l /shared-it/project.txt[39m[31D[36ms[39m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [32D[39m[4ms[24m[4ms[24m[38;5;244mudo ls -l /shared-it/project.txt[39m[32D[24m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [33Dc[4mc[24m[4mc[24m[38;5;244mat /etc/passwd[39m[14D[4mc[39m[4ma[24m[4mc[4ma[39m[4mt[24m[24m[36mc[24m[36ma[24m[36mt[39m[36mt[36m [39m[36mt[39m[39m [39m/[1m/[0m[1m/[39m[1me[0m[1me[39m[1mt[0m[1mt[39m[1mc[0m[1mc[39m[1m/[0m[1m/[39m[1mg[0m[39m [39m [39m [39m [39m [38;5;244mroup[39m[39mr[39mo[39mu[39mp[1mg[1mr[1mo[1mu[1mp[0m[?1l>[?2004l
+root:x:0:
+daemon:x:1:
+bin:x:2:
+sys:x:3:
+adm:x:4:hacker
+tty:x:5:
+disk:x:6:
+lp:x:7:
+mail:x:8:
+news:x:9:
+uucp:x:10:
+man:x:12:
+proxy:x:13:
+kmem:x:15:
+dialout:x:20:hacker
+fax:x:21:
+voice:x:22:
+cdrom:x:24:hacker
+floppy:x:25:hacker
+tape:x:26:
+sudo:x:27:hacker,alice
+audio:x:29:speech-dispatcher,hacker
+dip:x:30:hacker
+www-data:x:33:
+backup:x:34:
+operator:x:37:
+list:x:38:
+irc:x:39:
+src:x:40:
+shadow:x:42:
+utmp:x:43:
+video:x:44:hacker
+sasl:x:45:
+plugdev:x:46:hacker
+staff:x:50:
+games:x:60:
+users:x:100:hacker
+nogroup:x:65534:
+lpadmin:x:999:hacker
+systemd-journal:x:998:
+systemd-network:x:997:
+crontab:x:996:
+_dhcpcd:x:995:
+input:x:994:
+sgx:x:993:
+clock:x:992:
+kvm:x:991:
+render:x:990:
+netdev:x:989:hacker
+scanner:x:101:saned,hacker
+tss:x:988:
+systemd-timesync:x:987:
+kismet:x:102:
+_gophish:x:103:
+messagebus:x:986:
+tcpdump:x:985:
+_ssh:x:984:
+ssl-cert:x:983:postgres
+redis:x:106:_gvm
+i2c:x:982:
+plocate:x:104:
+stunnel:x:981:stunnel
+redsocks:x:107:
+Debian-snmp:x:108:
+mysql:x:978:
+bluetooth:x:977:hacker
+sslh:x:109:
+postgres:x:110:
+avahi:x:111:
+speech-dispatcher:x:976:
+mosquitto:x:975:
+sambashare:x:980:
+nm-openvpn:x:974:
+inetsim:x:973:
+wireshark:x:105:hacker
+_gvm:x:112:
+pipewire:x:972:
+nm-openconnect:x:971:
+saned:x:114:
+geoclue:x:970:
+lightdm:x:113:
+polkitd:x:969:
+rtkit:x:968:
+colord:x:967:
+pcscd:x:966:
+kali-trusted:x:115:
+hacker:x:1000:
+kaboxer:x:116:hacker
+izoo:x:1001:
+mbush:x:1002:
+mose:x:1003:
+greg:x:1004:
+maina:x:1006:
+vboxusers:x:965:
+alice:x:1007:
+bob:x:1008:
+itstaff:x:1009:bob,alice
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hg[4mg[24m[4mg[24m[38;5;244mroups bob[39m[9D[4mg[39m[4mr[24m[4mg[4mr[39m[4mo[24m[4mo[39m[4mu[24m[4mu[39m[4mp[24m[4mp[39m[4ms[24m[24m[36mg[24m[36mr[24m[36mo[24m[36mu[24m[36mp[24m[36ms[39m[39m [39mb[39mo[39mb[?1l>[?2004l
+bob : bob itstaff
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hgroups bob[10D[36mg[36mr[36mo[36mu[36mp[36ms[39m[4C [38;5;244mb[39m [39m [38;5;244mob[39m [39m [39m [38;5;244mbob[39m[39ma[39m [39m [38;5;244mlice[39m[39ml[39mi[39mc[39me[?1l>[?2004l
+alice : alice sudo itstaff
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hc[4mc[24m[4mc[24m[38;5;244mat /etc/group[39m[13D[4mc[39m[4ma[24m[4mc[4ma[39m[4mt[24m[24m[36mc[24m[36ma[24m[36mt[39m[36mc[36ma[39m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [12D[39m[4mc[39m[4ma[24m[38;5;244mt /etc/group[39m[12D[4mc[24m[24m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [13D[4mc[24m[38;5;244mat /etc/group[39m[13D[24m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [14Ds[4ms[24m[4ms[24m[38;5;244mudo ls -l /shared-it/project.txt[39m[32D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4ms[4mu[24m[24m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [31D[24m[36ms[24m[36mu[39m[38;5;244mdo ls -l /shared-it/project.txt[39m[31D[36ms[39m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [32D[39m[4ms[24m[4ms[24m[38;5;244mudo ls -l /shared-it/project.txt[39m[32D[24m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [33Dl[36ml[39m[36ml[39m[38;5;244ms -l /shared-it/project.txt[39m[27D[36ml[36ms[39m[39m [39m-[39ml[39m [39m/[39ms[39mh[39ma[39mr[39me[39md[39m-[39mi[39mt[39m/[39mp[39mr[39mo[39mj[39me[39mc[39mt[39m.[39mt[39mx[39mt[25D[32m-[32ml[39m[23C [38;5;244mt[39m [39m [38;5;244mxt[39m [39m [39m [38;5;244mtxt[39m [39m [39m [39m [38;5;244m.txt[39m [39m [39m [39m [39m [38;5;244mt.txt[39m [39m [39m [39m [39m [39m [38;5;244mct.txt[39m [39m [39m [39m [39m [39m [39m [38;5;244mect.txt[39m [39m [39m [39m [39m [39m [39m [39m [8D[38;5;244mject.txt[39m[8D [39m [39m [39m [39m [39m [39m [39m [39m [9D[38;5;244moject.txt[39m[9D [39m [39m [39m [39m [39m [39m [39m [39m [39m [10D[38;5;244mroject.txt[39m[10D [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [11D[11D[1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[1m/[0m[38;5;244mproject.txt[39m[11D[1mt[0m[0m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [12D[38;5;244m/project.txt[39m[12D[1mi[0m[0m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [13D[38;5;244mt/project.txt[39m[13D[1mi[39m[1mt[0m[32ml[32md[39m[0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[39m[1mt[0m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [22D[32md[32m [39m[0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[11D[32md[39m[39m [?1l>[?2004l
+drwxrwx--- 2 root itstaff 4096 Dec 17 18:14 [0m[01;34m/shared-it[0m
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hls -ld  /shared-it[18D[36ml[36ms[39m [32m-[32ml[32md[39m[2C[1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[39ms[36ml[36ms[39m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4ms[39m[4ml[39m[4ms[24m[4ms[4mh[4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4ma[4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4mr[4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4me[4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[P[18C [19D[P[18C [19D[P[18C [19D[4ms[24m[P[18C [19D[4ms[4mu[4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4md[4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4mo[4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4m [4ml[4ms[24m[39m [32m-[32ml[32md[39m [0m [1m/[1ms[1mh[1ma[1mr[1me[1md[1m-[1mi[1mt[0m[18D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[24m [24m[36ml[24m[36ms[39m[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[32ml[39m[39m [P[11C [13D[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[?1l>[?2004l
+[sudo] password for hacker: 
+total 0
+-rw-r--r-- 1 alice itstaff 0 Dec 17 18:14 project.txt
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo ls -l  /shared-it[39m[21D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mc[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [16D[4mc[24m[38;5;244mhage -d 0 alice[39m[15D[4mc[39m[4mh[24m[4mh[39m[4ma[24m[4ma[39m[4mg[24m[4mg[39m[4me[24m[24m[36mc[24m[36mh[24m[36ma[24m[36mg[24m[36me[39m[36me[36m [39m[36me[39m[39m [39m-[32m-[39m[32m-[32ml[39m[39m [39m [39m [39m [39m [39m [39m [39m [8D[38;5;244m alice[39m[32ml[32m [39m[32ml[39m[39m [39ma[39ml[39mi[39mc[39me[?1l>[?2004l
+Last password change					: password must be changed
+Password expires					: password must be changed
+Password inactive					: password must be changed
+Account expires						: never
+Maximum number of days between password change		: 60
+Number of days of warning before password expires	: 7
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo chage -l alice[39m[18D[4ms[39m[4my[24m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [17D[4ms[4my[4ms[24m[4ms[4mt[24m[4mt[4me[24m[4me[4mm[24m[4mm[4mc[24m[4mc[4mt[24m[4mt[4ml[24m[9D[24m[36ms[24m[36my[24m[36ms[24m[36mt[24m[36me[24m[36mm[24m[36mc[24m[36mt[24m[36ml[39m[36ml[36m [39m[36ml[39m[39m status ssh[?1l>[?2004l
+[?1h=[0;1;32m●[0m ssh.service - OpenBSD Secure Shell server[m
+     Loaded: loaded (]8;;file://kali/usr/lib/systemd/system/ssh.service\/usr/lib/systemd/system/ssh.service]8;;\; [0;1;38:5:185mdisabled[0m; preset: [0;1;38:5:185mdisabled[0m)[m]8;;\
+     Active: [0;1;32mactive (running)[0m since Sat 2026-12-19 10:48:51 EST; 29min ago[m
+ Invocation: 6384a37fbe0344d6bf9dcfdf2e539f83[m
+       Docs: ]8;;man:sshd(8)\man:sshd(8)]8;;\[m]8;;\
+             ]8;;man:sshd_config(5)\man:sshd_config(5)]8;;\[m]8;;\
+    Process: 60181 ExecStartPre=/usr/sbin/sshd -t (code=exited, status=0/SUCCESS)[m
+   Main PID: 60183 (sshd)[m
+      Tasks: 1[0;38:5:245m (limit: 9060)[0m[m
+     Memory: 2M (peak: 3M)[m
+        CPU: 41ms[m
+     CGroup: /system.slice/ssh.service[m
+             └─[0;38:5:245m60183 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"[0m[m
+[m
+Dec 19 10:48:51 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...[m
+Dec 19 10:48:51 kali sshd[60183]: Server listening on 0.0.0.0 port 22.[m
+Dec 19 10:48:51 kali sshd[60183]: Server listening on :: port 22.[m
+Dec 19 10:48:51 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.[m
+[K[?1l>                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo -l -U alice[16D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [32m-[32ml[39m [32m-[32mU[39m [4ma[4ml[4mi[4mc[4me[24m[?1l>[?2004l
+Matching Defaults entries for alice on kali:
+    secure_path=/usr/sbin\:/usr/bin\:/sbin\:/bin
+
+Runas and Command-specific defaults for alice:
+    Defaults!/usr/sbin/visudo env_keep+="SUDO_EDITOR EDITOR VISUAL"
+
+User alice may run the following commands on kali:
+    (ALL : ALL) ALL
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hsudo -l -U alice[16D[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m [32m-[32ml[39m [32m-[32mU[39m [4ma[4ml[4mi[4mc[4me[24m[4mc[24m[24m [38;5;244me[39m[4mi[24m[24m [39m [38;5;244mce[39m[4ml[24m[24m [39m [39m [38;5;244mice[39m[4ma[24m[24m [39m [39m [39m [38;5;244mlice[39m[24m [39m [39m [39m [39m [38;5;244malice[39m[39mb[39m [39m [39m [39m [4mb[24m[4mb[4mo[24m[4mo[4mb[24m[?1l>[?2004l
+Matching Defaults entries for bob on kali:
+    secure_path=/usr/sbin\:/usr/bin\:/sbin\:/bin
+
+Runas and Command-specific defaults for bob:
+    Defaults!/usr/sbin/visudo env_keep+="SUDO_EDITOR EDITOR VISUAL"
+
+User bob may run the following commands on kali:
+    (ALL) NOPASSWD: /bin/systemctl restart ssh
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004he[4me[24m[4me[24m[38;5;244mxit[39m[4me[39m[4mx[24m[24m[36me[24m[36mx[39m[36me[36mx[36mi[39m[39m[4me[39m[4mx[39m[4mi[24m[4mi[39m[4mt[24m[24m[36me[24m[36mx[24m[36mi[24m[36mt[39m[?1l>[?2004l
+
+Script done on 2026-12-19 11:18:45-05:00 [COMMAND_EXIT_CODE="0"]

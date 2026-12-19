@@ -1,0 +1,160 @@
+Script started on 2026-12-19 10:34:15-05:00 [TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="235" LINES="61"]
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo chage -d 0 alice[39m[20D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mu[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [15D[4mu[24m[38;5;244msermod -aG itstaff alice[39m[24D[4mu[39m[4ms[24m[24m[36mu[24m[36ms[39m[36ms[36me[39m[39m[4mu[39m[4ms[39m[4me[24m[4me[39m[4mr[24m[4mr[39m[4mm[24m[4mm[39m[4mo[24m[4mo[39m[4md[24m[24m[36mu[24m[36ms[24m[36me[24m[36mr[24m[36mm[24m[36mo[24m[36md[39m[36md[36m [39m[36md[39m[39m [39m-[32m-[39m[32m-[32ma[39m[32ma[32mG[39m[32mG[32m [39m[32mG[39m[39m [39ms[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [12D[38;5;244mtylist mose[39m[11D[39mu[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [10Ddo alice[?1l>[?2004l
+[sudo] password for hacker: 
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hg[4mg[24m[4mg[24m[38;5;244mroups bob[39m[9D[4mg[39m[4mo[24m[39m [39m [39m [39m [39m [39m [39m [39m [8D[4mg[4mo[4mr[24m[4mr[4mu[24m[4mu[4mp[24m[4mp[4ms[24m[4mp[24m[24m [4mu[24m[24m [4mr[24m[24m [4mg[4mo[24m[24m [4mg[24m[24m [4mg[24m[38;5;244mroups bob[39m[9D[4mg[39m[4mr[24m[4mg[4mr[39m[4mo[24m[4mo[39m[4mu[24m[4mu[39m[4mp[24m[4mp[39m[4ms[24m[24m[36mg[24m[36mr[24m[36mo[24m[36mu[24m[36mp[24m[36ms[39m[36ms[36m [39m[36ms[39m[39m [39ma[39m [39m [38;5;244mlice[39m[39ml[39mi[39mc[39me[?1l>[?2004l
+alice : alice sudo itstaff
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo usermod -aG sudo alice[39m[26D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39m-[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [21D[32m-[39m[32m-[32ml[39m[32ml[32m [39m[32ml[39m[39m -[32m-[39m[32m-[32mU[39m[32mU[32m [39m[32mU[39m[39m a[4ma[24m[4ma[4ml[24m[4ml[4mi[24m[4mi[4mc[24m[4mc[4me[24m[?1l>[?2004l
+Matching Defaults entries for alice on kali:
+    secure_path=/usr/sbin\:/usr/bin\:/sbin\:/bin
+
+Runas and Command-specific defaults for alice:
+    Defaults!/usr/sbin/visudo env_keep+="SUDO_EDITOR EDITOR VISUAL"
+
+User alice may run the following commands on kali:
+    (ALL : ALL) ALL
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hg[4mg[24m[4mg[24m[38;5;244mroups alice[39m[11D[4mg[39m[4mr[24m[4mg[4mr[39m[4mo[24m[4mo[39m[4mu[24m[4mu[39m[4mp[24m[4mp[39m[4ms[24m[24m[36mg[24m[36mr[24m[36mo[24m[36mu[24m[36mp[24m[36ms[39m[36ms[36m [39m[36ms[39m[39m [39mb[39m [39m [39m [39m [38;5;244mob[39m[39mo[39mb[?1l>[?2004l
+bob : bob itstaff
+                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo -l -U alice[39m[15D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36md[39m[39m[4ms[39m[4mu[39m[4md[24m[4md[39m[4mo[24m[4m[32ms[4m[32mu[4m[32md[4m[32mo[24m[39m[4m[32mo[4m[32m [24m[39m[4m[32mo[24m[39m[24m[39m [39mv[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [10D[4mv[24m[4mv[4mi[24m[24m[36mv[24m[36mi[39m[36mi[36ms[39m[39m[4mv[39m[4mi[39m[4ms[24m[4ms[4mu[24m[4mu[4md[24m[4md[4mo[24m[24m[36mv[24m[36mi[24m[36ms[24m[36mu[24m[36md[24m[36mo[39m[?1l>[?2004l
+[?2004h[?1049h[22;0;0t[1;61r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[59;111H(B[0;7m[ Reading... ](B[m[59;109H(B[0;7m[ Read 172 lines ](B[m[H(B[0;7m  GNU nano 9.3                                                                                                  /etc/sudoers.tmp                                                                                                           [1;234H(B[m[60d(B[0;7m^G(B[m Help[60;19H(B[0;7m^O(B[m Write Out[37G(B[0;7m^F(B[m Where Is[55G(B[0;7m^K(B[m Cut[60;73H(B[0;7m^T(B[m Execute[60;91H(B[0;7m^C(B[m Location[109G(B[0;7mM-U(B[m Undo[60;127H(B[0;7mM-A(B[m Set Mark[145G(B[0;7mM-](B[m To Bracket    (B[0;7mM-B(B[m Previous[181G(B[0;7m◂(B[m Back[60;199H(B[0;7m^◂(B[m Prev Word[217G(B[0;7m^A(B[m Home[61d(B[0;7m^X(B[m Exit[61;19H(B[0;7m^R(B[m Read File[37G(B[0;7m^\(B[m Replace[61;55H(B[0;7m^U(B[m Paste[61;73H(B[0;7m^J(B[m Justify[61;91H(B[0;7m^/(B[m Go To Line     (B[0;7mM-E(B[m Redo[61;127H(B[0;7mM-6(B[m Copy[61;145H(B[0;7m^B(B[m Where Was[163G(B[0;7mM-F(B[m Next[61;181H(B[0;7m▸(B[m Forward[61;199H(B[0;7m^▸(B[m Next Word[217G(B[0;7m^E(B[m End[2d[36m##[3d## sudoers file.[4d##[5d## This file MUST be edited with the 'visudo' command as root.[6d## Failure to use 'visudo' may result in syntax or file permission errors[7d## that prevent sudo from running.[9d## Please consider adding local content in /etc/sudoers.d/ instead of[10d## directly modifying this file.[12d# This causes mail to be sent to the mailto user if the user running[13d# sudo does not enter the correct password. This is off in Debian by[14d# default since Debian 14.[15d#Defaults[38;5;208m       [36mmail_badpass[17d##[18d## Host alias specification[19d##[20d## Groups of machines. These may include host names (optionally with wildcards),[21d## IP addresses, network numbers or netgroups.[22d# Host_Alias[38;5;208m    [36mWEBSERVERS = www1, www2, www3[24d##[25d## User alias specification[26d##[27d## Groups of users.  These may consist of user names, uids, Unix groups,[28d## or netgroups.[29d# User_Alias[38;5;208m    [36mADMINS = millert, dowdy, mikef[31d##[32d## Cmnd alias specification[33d##[34d## Groups of commands.  Often used to group related commands together.[35d# Cmnd_Alias[38;5;208m    [36mPROCESSES = /usr/bin/nice, /bin/kill, /usr/bin/renice, \[36d# [38;5;208m[22X[36;25H[36m    /usr/bin/pkill, /usr/bin/top[37d#[38d# Cmnd_Alias[38;5;208m    [36mREBOOT = /sbin/halt, /sbin/reboot, /sbin/poweroff[39d#[40d# Cmnd_Alias[38;5;208m    [36mPKGMAN = /usr/bin/apt, /usr/bin/dpkg, /usr/bin/rpm, \[41d# [38;5;208m[22X[41;25H[36m /usr/bin/yum, /usr/bin/dnf,  /usr/bin/zypper, \[42d# [38;5;208m[22X[42;25H[36m /usr/bin/pacman[44d##[45d## Defaults specification[46d##[47d## Preserve editor environment variables for visudo.[48d## To preserve these for all commands, remove the "!visudo" qualifier.[49d[39m(B[mDefaults!/usr/sbin/visudo env_keep += "SUDO_EDITOR EDITOR VISUAL"[50d[36m##[51d## Preserve EDITOR environment variables for all users in the sudo group.[52d## This allows running arbitrary commands, but sudo members are root[53d## equivalent anyway.[54d#Defaults:%sudo env_keep += "SUDO_EDITOR EDITOR VISUAL"[55d##[56d## Use a hard-coded PATH instead of the user's to find commands.[57d## This also helps prevent poorly written scripts from running[58d## arbitrary commands under sudo.[2d[39m(B[m[?12l[?25h[?25l[?12l[?25h[3d[?25l[?12l[?25h[4d[?25l[?12l[?25h[5d[?25l[?12l[?25h[6d[?25l[?12l[?25h[7d[?25l[?12l[?25h[8d[?25l[?12l[?25h[9d[?25l[?12l[?25h[10d[?25l[?12l[?25h[11d[?25l[?12l[?25h[12d[?25l[?12l[?25h[13d[?25l[?12l[?25h[14d[?25l[?12l[?25h[15d[?25l[?12l[?25h[16d[?25l[?12l[?25h[17d[?25l[?12l[?25h[18d[?25l[?12l[?25h[19d[?25l[?12l[?25h[20d[?25l[?12l[?25h[21d[?25l[59d[K[?12l[?25h[22d[?25l[?12l[?25h[23d[?25l[?12l[?25h[24d[?25l[?12l[?25h[25d[?25l[?12l[?25h[26d[?25l[?12l[?25h[27d[?25l[?12l[?25h[28d[?25l[?12l[?25h[29d[?25l[?12l[?25h[30d[?25l[?12l[?25h[31d[?25l[?12l[?25h[32d[?25l[?12l[?25h[33d[?25l[?12l[?25h[34d[?25l[?12l[?25h[35d[?25l[?12l[?25h[36d[?25l[?12l[?25h[37d[?25l[?12l[?25h[38d[?25l[?12l[?25h[39d[?25l[?12l[?25h[40d[?25l[?12l[?25h[41d[?25l[?12l[?25h[42d[?25l[?12l[?25h[43d[?25l[?12l[?25h[44d[?25l[?12l[?25h[45d[?25l[?12l[?25h[46d[?25l[?12l[?25h[47d[?25l[?12l[?25h[48d[?25l[?12l[?25h[49d[?25l[?12l[?25h[50d[?25l[?12l[?25h[51d[?25l[?12l[?25h[52d[?25l[?12l[?25h[53d[?25l[?12l[?25h[54d[?25l[?12l[?25h[55d[?25l[?12l[?25h[56d[?25l[?12l[?25h[57d[?25l[?12l[?25h[58d[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1HDefaults secure_path="/usr/sbin:/usr/bin:/sbin:/bin"[?25l[?12l[?25h[A[?25l[?12l[?25h[58d[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h[C[?25l[?12l[?25h[C[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## You may wish to keep some of the following environment variables##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## when running commands via sudo.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Locale settings##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults env_keep += "LANG LANGUAGE LINGUAS LC_* _XKB_CHARSET"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Run X applications through sudo; HOME is used to find the##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## .Xauthority file.  Note that other programs use HOME to find   ##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## configuration files and this may lead to privilege escalation!##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults env_keep += "HOME"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## X11 resource path settings##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults env_keep += "XAPPLRESDIR XFILESEARCHPATH XUSERFILESEARCHPATH"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Desktop path settings##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults env_keep += "QTDIR KDEDIR"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Allow sudo-run commands to inherit the callers' ConsoleKit session##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults env_keep += "XDG_SESSION_COOKIE"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to enable special input methods.  Care should be taken as##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## this may allow users to subvert the command being run via sudo.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults env_keep += "XMODIFIERS GTK_IM_MODULE QT_IM_MODULE QT_IM_SWITCHER"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to preserve proxy settings from user environments of root##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## equivalent users (group sudo)##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults:%sudo env_keep += "http_proxy https_proxy ftp_proxy all_proxy no_proxy"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to preserve environment variables for grep##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults:%sudo env_keep += "GREP_COLOR"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to preserve git related environment. While you shouldn't##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## normally run git as root, you need to with etckeeper##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults:%sudo env_keep += "GIT_AUTHOR_* GIT_COMMITTER_*"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to preserve Debian-related environment variables. root ##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## won't have sensible values for them.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults:%sudo env_keep += "EMAIL DEBEMAIL DEBFULLNAME"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to allow root to use the calling user's ssh agent##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## transparently. This enabled "sudo scp" or "sudo rsync"##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults:%sudo env_keep += "SSH_AGENT_PID SSH_AUTH_SOCK"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to allow root to use the calling user's gpg agent##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## transparently. This enabled "sudo scp" or "sudo rsync"##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults:%sudo env_keep += "GPG_AGENT_INFO"# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to disable "use_pty" when running commands as root.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Commands run as non-root users will run in a pseudo-terminal,##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## not the user's own terminal, to prevent command injection.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults>root !use_pty# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to run commands in the background by default.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## This can be used to prevent sudo from consuming user input while##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## a non-interactive command runs if "use_pty" or I/O logging are##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## enabled.  Some commands may not run properly in the background.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults exec_background# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to send mail if the user does not enter the correct password.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults mail_badpass# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to enable logging of a command's output, except for##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## sudoreplay and reboot.  Use sudoreplay to play back logged sessions.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Sudo will create up to 2,176,782,336 I/O logs before recycling them.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Set maxseq to a smaller number if you don't have unlimited disk space.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults log_output# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults!/usr/bin/sudoreplay !log_output# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults!REBOOT !log_output# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults maxseq = 1000# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to disable intercept and log_subcmds for debuggers and##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## tracers.  Otherwise, anything that uses ptrace(2) will be unable##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## to run under sudo if intercept_type is set to "trace".##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults!DEBUGGERS !intercept, !log_subcmds# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to disable intercept and log_subcmds for package managers.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Some package scripts run a huge number of commands, which is made##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## slower by these options and also can clutter up the logs.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults!PKGMAN !intercept, !log_subcmds# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment to disable PAM silent mode.  Otherwise messages by PAM##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## modules such as pam_faillock will not be printed.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults !pam_silent# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Uncomment for sudo to require the password of the target user to##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## allow changing users. By default, with this commented, sudo asks for##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## the password of the calling user.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Before uncommenting this, make sure that all your local configuration##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## that is intended to escalate privileges with the credentials of the##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## calling user have an explicit "Defaults:<entity> !targetpw" line.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Defaults targetpw# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Runas alias specification##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## User privilege specification##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1Hroot ALL=(ALL:ALL) ALLro[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# Allow members of group sudo to execute any command.# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# This is going to become optional at some point in the future, so please# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# consider adding a file in /etc/sudoers.d/zz_group_sudo containing this if# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m# you want the sudo group to work. See also Bug#1136732.# [39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1HDefaults:%wheel !targetpwDe[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H%sudo ALL=(ALL:ALL) ALL%s[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## Read drop-in files from /etc/sudoers.d. Consider setting##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## !targetpw in your snippets, so that Debian might change the##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## default at some time in the future.##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[36m## See sudoers(5) for more information on "@include" directives:##[39m(B[m[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H@includedir /etc/sudoers.d@i[?25l[?12l[?25h7[2;59r8[59d
+[1;61r[58;1H[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[1;130H(B[0;7m*[234G(B[m[58dbob ALL=(ALL) NOPASSWD: /bin/systemctl restart ssh[?12l[?25h[?25l[60;19H            [37G           [55G    (B[0;7mM-D(B[m DOS Format          [60;91H           [109G        (B[0;7mM-A(B[m Append            [145G[30X[60;175H(B[0;7m^Q(B[m Discard buffer[K[61;2H(B[0;7mC(B[m Cancel[61;19H            [37G          [61;55H    (B[0;7mM-B(B[m Backup File         [61;91H[26X[61;117H(B[0;7mM-P(B[m Prepend       [61;145H            [163G            (B[0;7m^T(B[m Browse[K[59d(B[0;7mWrite to File: /etc/sudoers.tmp                                                                                                                                                                                                            [59;32H(B[m[?12l[?25h[?25l[59;110H[1K (B[0;7m[ Writing... ](B[m[K[1;130H(B[0;7m [234G(B[m[59;109H(B[0;7m[ Wrote 173 lines ](B[m[60;19H(B[0;7m^O(B[m Write Out[37G(B[0;7m^F(B[m Where Is[55G(B[0;7m^K(B[m Cut            (B[0;7m^T(B[m Execute[60;91H(B[0;7m^C(B[m Location[109G(B[0;7mM-U(B[m Undo          (B[0;7mM-A(B[m Set Mark[145G(B[0;7mM-](B[m To Bracket    (B[0;7mM-B(B[m Previous      (B[0;7m◂(B[m Back     [199G(B[0;7m^◂(B[m Prev Word[217G(B[0;7m^A(B[m Home[61;2H(B[0;7mX(B[m Exit  [61;19H(B[0;7m^R(B[m Read File[37G(B[0;7m^\(B[m Replace[61;55H(B[0;7m^U(B[m Paste          (B[0;7m^J(B[m Justify[61;91H(B[0;7m^/(B[m Go To Line     (B[0;7mM-E(B[m Redo          (B[0;7mM-6(B[m Copy[61;145H(B[0;7m^B(B[m Where Was[163G(B[0;7mM-F(B[m Next          (B[0;7m▸(B[m Forward[61;199H(B[0;7m^▸(B[m Next Word[217G(B[0;7m^E(B[m End[?12l[?25h[58;51H[?25l[59d[J[61d[?12l[?25h[61;1H[?1049l[23;0;0t[?1l>[?2004l                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hs[4ms[24m[4ms[24m[38;5;244mudo visudo[39m[10D[4ms[39m[4mu[24m[24m[36ms[24m[36mu[39m[36ms[36mu[36m [39m[39m [39m [39m [39m [39m [39m [39m [39m [8D[36ms[36mu[39m[39m -[32m-[39m[32m-[32m [39m[32m-[39m[39m bob[?1l>[?2004l
+Password: 
+]3008;start=3343030d6c6942b0aa73371988ab48b9;user=hacker;hostname=kali;machineid=02003afe9b8f4a1c9d4eecaae10a1bc5;bootid=335647067d514dc1930f303ad2f3acb4;pid=59826;pidfdid=62520;comm=su;targetuser=bob;type=session\$ sudo systemctl restart ssh
+$ sudo update
+[sudo] password for bob: 
+sudo: update: command not found
+$ sudo apt update
+[sudo] password for bob: 
+Sorry, user bob is not allowed to execute '/usr/bin/apt update' as root on kali.hacker.
+$ ^C
+$ ^Z^[[D^[[D^[[D^[[D^[[C^[[C^[[A                            e   exit
+]3008;end=3343030d6c6942b0aa73371988ab48b9\                                                                                                                                                                                                                                           ]0;hacker@kali: ~/linuxadministration
+[0m[27m[24m[J[32m┌──([1m[32m[34mhacker㉿kali[0m[34m[32m)-[[1m[32m[39m~/linuxadministration[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004he[4me[24m[4me[24m[38;5;244mxit[39m[4me[39m[4mx[24m[24m[36me[24m[36mx[39m[36me[36mx[36mi[39m[39m[4me[39m[4mx[39m[4mi[24m[4mi[39m[4mt[24m[24m[36me[24m[36mx[24m[36mi[24m[36mt[39m[?1l>[?2004l
+
+Script done on 2026-12-19 10:57:42-05:00 [COMMAND_EXIT_CODE="130"]
