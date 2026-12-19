@@ -1,6 +1,4 @@
-Creating the itstaff group.
-Verifying group existence.
-Adding alice and bob to itstaff.
-Verifying group membership.
-Removing bob from the group.
-Deleting the group after completing dependent tasks
+Created a shared directory named shared-it.
+Applied ownership and permissions using chown and chmod.
+770,600
+Created project.txt and assigned ownership to alice and group itstaff.
