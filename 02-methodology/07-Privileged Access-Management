@@ -1,0 +1,9 @@
+Implemented administrative access controls by:
+
+Adding alice to the sudo group.
+Verifying alice's administrative privileges.
+Displaying permitted sudo commands.
+Configuring bob to restart the SSH service only.
+Testing bob's permitted administrative operation.
+
+Verifying that unrelated administrative commands are denied.
