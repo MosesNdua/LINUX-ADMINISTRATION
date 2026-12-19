@@ -19,3 +19,15 @@ grep -E '^(alice|bob|charlie):' /etc/passwd
 
 # 6. Change Alice's login shell
 sudo usermod -s /bin/bash alice
+
+# 7. Verify Alice's shell
+grep '^alice:' /etc/passwd
+
+# 8. Lock Charlie's account
+sudo passwd -l charlie
+
+# 9. Unlock Charlie's account
+sudo passwd -u charlie
+
+# 10. Delete Charlie and home directory
+sudo userdel -r charlie
