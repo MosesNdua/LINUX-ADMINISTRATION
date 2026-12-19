@@ -1,0 +1,7 @@
+Generating an SSH key pair for alice.
+Verifying generated key files.
+Configuring public-key authentication.
+Testing SSH key-based login.
+Configuring the SSH service to allow public-key authentication.
+Disabling password authentication.
+Restarting and verifying the SSH service.
