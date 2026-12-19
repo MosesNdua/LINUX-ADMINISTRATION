@@ -1,0 +1,24 @@
+# 1. Create group
+sudo groupadd itstaff
+
+# 2. Verify group
+getent group itstaff
+
+# 3. Add Alice and Bob to itstaff
+sudo usermod -aG itstaff alice
+sudo usermod -aG itstaff bob
+
+# 4. Verify Alice's membership
+groups alice
+
+# 5. Verify Bob's membership
+groups bob
+
+# 6. Remove Bob from itstaff
+sudo gpasswd -d bob itstaff
+
+# 7. Verify Bob's removal
+groups bob
+
+# 8. Delete group (after completing Task 3)
+sudo groupdel itstaff
